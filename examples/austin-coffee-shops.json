@@ -1,0 +1,43 @@
+{
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "title": "Juniper Coffee Counter",
+        "type": " Coffee shop ",
+        "address": "100 Example Ave",
+        "rating": 4.8,
+        "reviews": 128,
+        "gps_coordinates": {"latitude": 0, "longitude": 0}
+      },
+      {
+        "position": 2,
+        "title": " JUNIPER  COFFEE COUNTER ",
+        "address": "100 example ave",
+        "rating": 4.8,
+        "reviews": 128
+      },
+      {
+        "position": 3,
+        "title": "Juniper Coffee Counter",
+        "type": "Cafe",
+        "address": "200 Example Ave",
+        "rating": 4.5,
+        "reviews": 52
+      },
+      {
+        "position": 4,
+        "title": "Mesa Paper Cup",
+        "type": "Coffee shop",
+        "address": "300 Example Ave",
+        "rating": 7,
+        "reviews": null
+      },
+      {
+        "position": 5,
+        "title": " ",
+        "address": "400 Example Ave"
+      }
+    ]
+  }
+}
