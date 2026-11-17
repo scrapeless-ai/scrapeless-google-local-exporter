@@ -13,7 +13,7 @@
 
 Export Google Local business listings by industry and city to a validated, deduplicated CSV with Python and Scrapeless.
 
-**[Get your Scrapeless API key with $5 in free credits](https://app.scrapeless.com/passport/register?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-google-local-exporter&utm_content=repository-readme)**
+**[Get $5 in free Scrapeless credits · No credit card required](https://app.scrapeless.com/passport/register?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-google-local-exporter&utm_content=repository-readme)**
 
 - **Documentation:** [Google Search API for Google Local](https://docs.scrapeless.com/en/docs/scraping-api/google-search/endpoints/?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-google-local-exporter&utm_content=repository-readme#google-local)
 - **Command help:** `python3 export_local.py --help`
